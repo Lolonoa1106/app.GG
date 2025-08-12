@@ -1,0 +1,2 @@
+var a=Object.defineProperty;var n=(e,i,t)=>i in e?a(e,i,{enumerable:!0,configurable:!0,writable:!0,value:t}):e[i]=t;var s=(e,i,t)=>n(e,typeof i!="symbol"?i+"":i,t);import{c as r}from"./BjrUJbJO.js";class h{constructor(i,t,l){s(this,"_link");s(this,"_channel");s(this,"_socialType");this._link=l,this._channel=i,this._socialType=t}get link(){return this._link}get name(){return r(this._channel||this._socialType,"_")}get icon(){return this._socialType==="HOME"?"web":`social/${this._socialType.toLowerCase()}`}}export{h as S};
+//# sourceMappingURL=CiXgHtqx.js.map

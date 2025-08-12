@@ -1,0 +1,2 @@
+import{d as s,I as d,u as o,q as t,n as p,o as a,c as u}from"./DrLNO3JT.js";import{_ as l}from"./DlAUqK2U.js";const m={class:"divider"},f=s({__name:"Divider",props:{color:{},height:{default:1},opacity:{default:1}},setup(c){d(_=>({"66f500ec":o(r),"67b77440":o(i),"3d02da72":o(n)}));const e=c,r=t(()=>e.color),i=t(()=>`${e.height}px`),n=t(()=>`${e.opacity}`);return(_,v)=>(a(),p("hr",m))}}),h=l(f,[["__scopeId","data-v-a1d063b3"]]),g=s({__name:"Divider",setup(c){return(e,r)=>(a(),u(h,{color:"white",opacity:.1}))}});export{g as _};
+//# sourceMappingURL=CDBEDk_8.js.map

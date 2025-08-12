@@ -1,0 +1,2 @@
+import{_ as t}from"./DlAUqK2U.js";import{n as o,o as a,b as r,v as e,F as d}from"./DrLNO3JT.js";const n={},i={class:"flex h-full w-full flex-col items-stretch gap-4"};function f(l,s){return a(),o(d,null,[r("div",i,[e(l.$slots,"header"),s[0]||(s[0]=r("div",{class:"h-divider"},null,-1)),e(l.$slots,"card"),s[1]||(s[1]=r("div",{class:"h-divider"},null,-1)),e(l.$slots,"tab"),s[2]||(s[2]=r("div",{class:"h-divider"},null,-1)),e(l.$slots,"chart")]),e(l.$slots,"default")],64)}const v=t(n,[["render",f]]);export{v as default};
+//# sourceMappingURL=Ci-dI548.js.map

@@ -1,0 +1,2 @@
+import{d as a,n as l,o as r,v as t,b as i,t as p}from"./DrLNO3JT.js";import{_ as u}from"./DlAUqK2U.js";const c=a({__name:"EpButton",props:{label:{},value:{}},emits:["click"],setup(m,{emit:s}){const n=s;return(e,o)=>(r(),l("button",{class:"button",onClick:o[0]||(o[0]=d=>n("click",e.value))},[t(e.$slots,"prefix",{},void 0,!0),t(e.$slots,"middle",{},()=>[i("span",null,p(e.label),1)],!0),t(e.$slots,"suffix",{},void 0,!0)]))}}),b=u(c,[["__scopeId","data-v-ccd6458b"]]);export{b as E};
+//# sourceMappingURL=Bv5yeMvl.js.map

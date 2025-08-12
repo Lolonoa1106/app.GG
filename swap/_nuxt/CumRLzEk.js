@@ -1,0 +1,2 @@
+import{I as s}from"./DqQLTvOC.js";import{d as a,n as i,o as n,b as e,t as o}from"./DrLNO3JT.js";import{_ as r}from"./DlAUqK2U.js";const c={class:"title-container"},p={class:"text-[32px] font-bold leading-normal"},d={class:"description"},l=a({__name:"PageTitle",props:{title:{},description:{},imgSrc:{default:s.logo},imgWidth:{default:64}},setup(_){return(t,m)=>(n(),i("div",c,[e("h2",p,o(t.title),1),e("p",d,o(t.description),1)]))}}),u=r(l,[["__scopeId","data-v-75d1ff88"]]);export{u as P};
+//# sourceMappingURL=CumRLzEk.js.map

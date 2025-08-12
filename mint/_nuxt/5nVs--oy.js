@@ -1,0 +1,2 @@
+import{d as n,I as t,u as r,q as c,n as p,o as i,L as m,t as l}from"./DrLNO3JT.js";import{_ as d}from"./DlAUqK2U.js";const u=n({__name:"EpIcon",props:{name:{},size:{default:16},color:{default:"text-inherit"}},setup(e){t(a=>({"0dfda906":r(o)}));const s=e,o=c(()=>`${s.size}px`);return(a,_)=>(i(),p("span",{class:m(["material-icons material-icons-round",s.color])},l(a.name),3))}}),z=d(u,[["__scopeId","data-v-07d4a68b"]]);export{z as E};
+//# sourceMappingURL=5nVs--oy.js.map

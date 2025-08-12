@@ -1,0 +1,2 @@
+import{b as p,d as n}from"./Bdhj2Ie3.js";import{r as c,f as g,l as f,i}from"./DrLNO3JT.js";const q=(r,o=!1)=>{const e=c({...r}),a=p(),t=n(),u=()=>{const s=Number.parseInt(a.query.page);e.value.page=s||r.page};return g(u),f(()=>{u()}),i(e,()=>{if(o){t.replace({query:{...a.query,page:e.value.page}});return}t.push({query:{...a.query,page:e.value.page}})},{deep:!0}),{pagination:e}};export{q as u};
+//# sourceMappingURL=xN5j-TQm.js.map

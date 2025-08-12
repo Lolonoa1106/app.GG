@@ -1,0 +1,2 @@
+import"./Bdhj2Ie3.js";import{d as f,r as u,m as d,n as i,p as m}from"./DrLNO3JT.js";const p=Symbol.for("nuxt:client-only"),_=f({name:"ClientOnly",inheritAttrs:!1,props:["fallback","placeholder","placeholderTag","fallbackTag"],setup(b,{slots:e,attrs:r}){const l=u(!1);return d(()=>{l.value=!0}),m(p,!0),a=>{var t;if(l.value)return(t=e.default)==null?void 0:t.call(e);const n=e.fallback||e.placeholder;if(n)return n();const c=a.fallback||a.placeholder||"",o=a.fallbackTag||a.placeholderTag||"span";return i(o,r,c)}}});export{_};
+//# sourceMappingURL=CZ_iV7zC.js.map

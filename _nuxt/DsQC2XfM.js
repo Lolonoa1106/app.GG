@@ -1,0 +1,2 @@
+const t={color:"rgba(var(--bc-dark), var(--o1))",fontSize:"12px",fontFamily:"'Inter', 'Noto Sans KR', sans-serif"},e={useHTML:!0,itemStyle:t,itemHiddenStyle:{...t,textDecoration:"none",color:"rgba(var(--bc-dark), var(--o02))"},navigation:{activeColor:"var(--bc-buttonBorderActive)",inactiveColor:"var(--bc-buttonDisable)",style:t,enabled:!1}};export{t as c,e as l};
+//# sourceMappingURL=DsQC2XfM.js.map

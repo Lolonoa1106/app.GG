@@ -1,0 +1,2 @@
+const e=[{label:"Tokens",value:"token",isActive:!1},{label:"NFTs",value:"nft",isActive:!1}],a=[{accessorKey:"name",header:"Token",meta:{headAlign:"left",bodyAlign:"left"}},{accessorKey:"ratio",header:"Portfolio %",meta:{headAlign:"center",bodyAlign:"center"}},{accessorKey:"formattedBalance",header:"Value",meta:{headAlign:"right",bodyAlign:"right"}},{accessorKey:"formattedAmount",header:"Balance",meta:{headAlign:"right",bodyAlign:"right"}}];export{a as P,e as a};
+//# sourceMappingURL=DubnZEkq.js.map

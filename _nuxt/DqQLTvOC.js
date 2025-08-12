@@ -1,0 +1,2 @@
+import{g as e}from"./Dq-fOjVi.js";import{c as o}from"./hWnlz4zN.js";const n={bannerLogo:e("banner-logo.png"),background:e("main-background.png"),header:e("home-header.png"),logo:e("logo.svg"),thumbnail:{[o.RESEARCH]:e("research-default-image.png"),[o.NOTICE]:e("notice-default-image.png"),[o.BLOG]:e("blog-default-image.png"),[o.EVENT]:e("event-default-image.png"),ecosystem:e("ecosystem-default-image.png"),person:e("person-default-image.png")},onlyLogo:e("only-logo.png")};export{n as I};
+//# sourceMappingURL=DqQLTvOC.js.map

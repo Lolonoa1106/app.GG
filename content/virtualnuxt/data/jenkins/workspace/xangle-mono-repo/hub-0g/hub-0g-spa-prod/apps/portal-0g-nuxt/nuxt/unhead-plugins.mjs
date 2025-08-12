@@ -1,0 +1,2 @@
+import { CapoPlugin } from "/data/jenkins/workspace/xangle-mono-repo/hub-0g/hub-0g-spa-prod/node_modules/.pnpm/@unhead+vue@1.11.20_vue@3.5.4/node_modules/@unhead/vue/dist/index.mjs";
+export default import.meta.server ? [CapoPlugin({ track: true })] : [];
